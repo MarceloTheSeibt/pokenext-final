@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <Container className="">
+    <Container className="hm">
       <PokemonGrid />
     </Container>
   );
