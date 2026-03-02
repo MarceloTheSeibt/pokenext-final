@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/components/pokemon/PokemonFullDetails.jsx", "app/components/pokemon/PokemonFullDetails.jsx"  ],
   "exclude": ["node_modules"]
 }
